@@ -8,8 +8,6 @@ I'm a second year student at ESISAR (engineering school).
 I am currently studying electronics, programming (C), computer science.
 
 ## My projects
-+ NyxC2
-  > Cybersecurity project. Developed with python & C
 + CerbEDR
   > mini EDR project
 + Perceptron
