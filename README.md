@@ -10,7 +10,7 @@ I am currently studying electronics, programming (C), computer science.
 ## My projects
 + CerbEDR
   > mini EDR project
-+ Perceptron
++ Perceptron-MLP
   > the basic unit of artificial neural networks and one of the first machine learning algorithms.
 
 ## Tech stack & languages
